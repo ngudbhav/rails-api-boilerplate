@@ -94,4 +94,4 @@ group :test do
   gem "rspec-sidekiq"
 end
 
-gem "aws-sdk-s3", "~> 1.245"
+gem "aws-sdk-s3", "~> 1.246"
