@@ -142,7 +142,7 @@ GEM
       activesupport (>= 6.1)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    image_processing (2.2.2)
+    image_processing (2.3.0)
     io-console (0.9.5)
     irb (1.19.0)
       pp (>= 0.6.0)
@@ -386,7 +386,7 @@ DEPENDENCIES
   discard
   factory_bot_rails
   faker
-  image_processing (~> 2.2)
+  image_processing (~> 2.3)
   jwt
   phonelib
   puma (>= 5.0)
