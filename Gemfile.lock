@@ -125,7 +125,7 @@ GEM
     discard (2.0.0)
       activerecord (>= 7.0, < 9.0)
     docile (1.4.1)
-    drb (2.2.3)
+    drb (2.3.0)
     erb (6.0.7)
     erubi (1.13.1)
     factory_bot (6.6.0)
@@ -197,9 +197,9 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0)
-    prism (2.1.0-arm64-darwin)
-    prism (2.1.0-x86_64-linux-gnu)
+    prism (2.2.0)
+    prism (2.2.0-arm64-darwin)
+    prism (2.2.0-x86_64-linux-gnu)
     puma (8.1.4)
       nio4r (~> 2.0)
     racc (1.8.1)
@@ -346,8 +346,8 @@ GEM
       json
       simplecov
     simplecov_json_formatter (0.1.4)
-    strong_migrations (2.8.0)
-      activerecord (>= 7.2)
+    strong_migrations (3.0.0)
+      activerecord (>= 8)
     thor (1.5.0)
     thruster (0.1.28)
     thruster (0.1.28-arm64-darwin)
@@ -404,7 +404,7 @@ DEPENDENCIES
   sidekiq
   simplecov
   simplecov-json
-  strong_migrations (~> 2.8)
+  strong_migrations (~> 3.0)
   thruster
   trilogy
   tzinfo-data
